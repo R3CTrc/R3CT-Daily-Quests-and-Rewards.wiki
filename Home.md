@@ -15,6 +15,7 @@ Use the sidebar on the right or jump straight into the documentation below:
 
 * **📥 [Getting Started](Getting-Started)** - Installation instructions and required dependencies.
 * **⚙️ [Configuration Guide](Configuration-Guide)** - How to adjust the core mechanics and in-game client settings.
+* **🛠️ [Core Mechanics](Core-Mechanics)** - The master configuration for global rules, reroll costs, streak shields, and optimization.
 * **⚔️ [Quests Setup](Quests-Setup)** - Learn how to build custom daily tasks in `quests.json` (mine, kill, craft, etc.).
 * **🎁 [Daily Quest Rewards](Daily-Quest-Rewards)** - Learn how to customize the bonus loot given for completing all daily tasks.
 * **📅 [Daily Rewards](Daily-Rewards)** - Find out how to configure the tiered loot pools for consecutive login streaks.
