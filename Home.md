@@ -16,7 +16,8 @@ Use the sidebar on the right or jump straight into the documentation below:
 * **📥 [Getting Started](Getting-Started)** - Installation instructions and required dependencies.
 * **⚙️ [Configuration Guide](Configuration-Guide)** - How to adjust the core mechanics and in-game client settings.
 * **⚔️ [Quests Setup](Quests-Setup)** - Learn how to build custom daily tasks in `quests.json` (mine, kill, craft, etc.).
-* **🎁 [Rewards Setup](Rewards-Setup)** - Find out how to customize loot pools for login streaks and completed quests.
+* **🎁 [Daily Quest Rewards](Daily-Quest-Rewards)** - Learn how to customize the bonus loot given for completing all daily tasks.
+* **📅 [Login Rewards](Login-Rewards)** - Find out how to configure the tiered loot pools for consecutive login streaks.
 * **🖥️ [Commands & Permissions](Commands-&-Permissions)** - A complete list of all admin commands to manage player data.
 
 ---
