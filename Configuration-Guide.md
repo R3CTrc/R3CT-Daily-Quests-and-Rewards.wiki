@@ -33,18 +33,19 @@ This file controls the global technical rules of the mod.
 * **Reroll Costs:** Determine what it costs a player to reroll an unwanted quest.
 * **Streak Shields:** Configure how many consecutive "perfect days" are needed to earn a Streak Shield.
 * **XP Rewards:** Tweak global experience multipliers.
+* *Detailed setup guide:* ➡️ **[Core Mechanics](Core-Mechanics)**
 
 ### 2. `quests.json` (The Quest Pool)
 The heart of the mod! Here you can add, edit, or remove all the daily tasks players can receive (e.g., mining blocks, killing mobs).
-* *Detailed setup guide:* ➡️ **[Quests Setup](quests-setup)**
+* *Detailed setup guide:* ➡️ **[Quests Setup](Quests-Setup)**
 
 ### 3. `daily_quest_rewards.json` (Task Completion Loot)
 Controls the randomized bonus rewards given to players when they successfully complete their daily quests. Adjust the item types, quantities, and drop chances (weights).
-* *Detailed setup guide:* ➡️ **[Rewards Setup](rewards-setup)**
+* *Detailed setup guide:* ➡️ **[Daily Quest Rewards](Daily-Quest-Rewards)**
 
 ### 4. `daily_rewards.json` (Login Streak Loot)
 Customizes the consecutive login rewards. You can create different loot pools for specific day tiers (e.g., Days 1-4, Days 5-6, and the big Day 7 milestone).
-* *Detailed setup guide:* ➡️ **[Rewards Setup](rewards-setup)**
+* *Detailed setup guide:* ➡️ **[Daily Rewards](Daily-Rewards)**
 
 ---
 
