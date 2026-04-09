@@ -5,6 +5,7 @@ Welcome to the official documentation! This wiki contains everything you need to
 ![Minecraft Version](https://img.shields.io/badge/Minecraft-1.21.11-success)
 ![Fabric](https://img.shields.io/badge/Loader-Fabric-orange)
 ![NeoForge](https://img.shields.io/badge/Loader-NeoForge-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
