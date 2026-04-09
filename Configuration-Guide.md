@@ -53,7 +53,7 @@ Customizes the consecutive login rewards. You can create different loot pools fo
 You don't need to restart your entire server or game just to change a quest reward! 
 After editing and saving your `.json` files, simply use the built-in admin command in-game or in the server console to apply your changes instantly:
 
-    /r3ct reload
+    /rdq reload
 
 *(Make sure you have the appropriate admin permissions/OP to use this command).*
 
