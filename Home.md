@@ -18,7 +18,6 @@ Use the sidebar on the right or jump straight into the documentation below:
 * **⚔️ [Quests Setup](Quests-Setup)** - Learn how to build custom daily tasks in `quests.json` (mine, kill, craft, etc.).
 * **🎁 [Rewards Setup](Rewards-Setup)** - Find out how to customize loot pools for login streaks and completed quests.
 * **🖥️ [Commands & Permissions](Commands-Permissions)** - A complete list of all admin commands to manage player data.
-* **💡 [JSON Examples](Examples)** - Ready-to-use configuration snippets to copy and paste.
 
 ---
 
