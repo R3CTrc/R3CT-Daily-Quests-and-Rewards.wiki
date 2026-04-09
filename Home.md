@@ -36,6 +36,6 @@ No Java knowledge required—just simple JSON edits!
 
 ## 🔗 Useful Links
 
-* **Download the Mod:** Get the latest releases directly on **[Modrinth](https://modrinth.com/mod/r3ct-daily-quests-rewards)** or **[CurseForge](https://legacy.curseforge.com/minecraft/mc-mods/r3ct-daily-quests-rewards)**.
+* **Download the Mod:** Get the latest releases directly on **[Modrinth](https://modrinth.com/mod/r3ct-daily-quests-rewards)** or **[CurseForge](https://www.curseforge.com/minecraft/mc-mods/r3ct-daily-quests-rewards)**.
 * **Report a Bug:** Found an issue or have a feature request? Open a ticket on our **[Issue Tracker](https://github.com/R3CTrc/R3CT-Daily-Quests-and-Rewards/issues)**.
 * **Support the Project:** If this mod makes your server awesome, consider fueling my coding sessions on **[Ko-fi](https://ko-fi.com/r3ct_)**! ☕💻
