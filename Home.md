@@ -13,12 +13,12 @@ Welcome to the official documentation! This wiki contains everything you need to
 
 Use the sidebar on the right or jump straight into the documentation below:
 
-* **📥 [Getting Started](getting-started)** - Installation instructions and required dependencies.
-* **⚙️ [Configuration Guide](configuration)** - How to adjust the core mechanics and in-game client settings.
-* **⚔️ [Quests Setup](quests-setup)** - Learn how to build custom daily tasks in `quests.json` (mine, kill, craft, etc.).
-* **🎁 [Rewards Setup](rewards-setup)** - Find out how to customize loot pools for login streaks and completed quests.
-* **🖥️ [Commands & Permissions](commands-permissions)** - A complete list of all admin commands to manage player data.
-* **💡 [JSON Examples](examples)** - Ready-to-use configuration snippets to copy and paste.
+* **📥 [Getting Started](Getting-Started)** - Installation instructions and required dependencies.
+* **⚙️ [Configuration Guide](Configuration)** - How to adjust the core mechanics and in-game client settings.
+* **⚔️ [Quests Setup](Quests-Setup)** - Learn how to build custom daily tasks in `quests.json` (mine, kill, craft, etc.).
+* **🎁 [Rewards Setup](Rewards-Setup)** - Find out how to customize loot pools for login streaks and completed quests.
+* **🖥️ [Commands & Permissions](Commands-Permissions)** - A complete list of all admin commands to manage player data.
+* **💡 [JSON Examples](Examples)** - Ready-to-use configuration snippets to copy and paste.
 
 ---
 
