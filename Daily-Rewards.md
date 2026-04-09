@@ -1,4 +1,4 @@
-# 📅 Login Rewards Setup
+# 📅 Daily Rewards Setup
 
 The `daily_rewards.json` file controls the loot players receive simply for logging into the server consecutive days in a row. It features a tiered progression system, rewarding players with better loot the longer they maintain their streak!
 
