@@ -8,11 +8,10 @@ Before installing, ensure your game or server is running **Minecraft 1.21.11**. 
 
 ### 🟠 For Fabric:
 * **[Fabric API](https://modrinth.com/mod/fabric-api)** (Required)
-* **[Cloth Config API](https://modrinth.com/mod/cloth-config)** (Required)
-* **[Mod Menu](https://modrinth.com/mod/modmenu)** (Recommended - allows players to access the in-game settings screen)
+* **[Mod Menu](https://modrinth.com/mod/modmenu)** (Optional - allows players to access the in-game settings screen)
 
 ### 🔵 For NeoForge:
-* **[Cloth Config API](https://modrinth.com/mod/cloth-config)** (Required)
+* **Nothing!**
 
 ---
 
