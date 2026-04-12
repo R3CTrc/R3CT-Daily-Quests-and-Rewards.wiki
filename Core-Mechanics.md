@@ -24,7 +24,8 @@ The file is divided into three main categories: `"quests"`, `"streaks"`, and `"t
   },
   "streaks": {
     "perfectDaysForShield": 3,
-    "maxStoredShields": 3
+    "maxStoredQuestShields": 3,
+    "maxStoredRewardShields": 3
   },
   "technical": {
     "placedBlocksCacheLimit": 10000,
@@ -48,7 +49,8 @@ This section controls the economy and experience rewards of the daily tasks.
 ### 🛡️ Streaks Settings
 Controls the "Streak Shield" (Freeze) system, which automatically saves a player's streak if they miss a day.
 * **`perfectDaysForShield`** *(Integer)*: How many consecutive "perfect days" (completing all tasks) a player needs to earn 1 Streak Shield.
-* **`maxStoredShields`** *(Integer)*: The maximum number of shields a player can stockpile at one time.
+* **`maxStoredQuestShields`** *(Integer)*: The maximum number of Quest Streak Shields a player can stockpile at one time.
+* **`maxStoredRewardShields`** *(Integer)*: The maximum number of Reward Streak Shields a player can stockpile at one time.
 
 ### ⚙️ Technical Settings
 Advanced options for server optimization and scheduling.
