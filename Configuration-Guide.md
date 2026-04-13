@@ -15,6 +15,8 @@ Players can access these settings directly in the game:
 ### Available Options:
 * **HUD Toggle:** Turn the on-screen Quest HUD on or off (Can also be toggled using the `.` key by default).
 * **HUD Position:** Adjust the X and Y coordinates to move the HUD anywhere on your screen.
+* **HUD Scale:** Increase or decrease the overall size of the on-screen tracker.
+* **Menu Scaling:** Independently adjust the visual scale of the **Quest Screen**, **Reward Screen**, and **Leaderboard Screen** to perfectly fit your monitor's resolution.
 
 ---
 
