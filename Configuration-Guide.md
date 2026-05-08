@@ -1,4 +1,3 @@
-//Configuration Guide
 # ⚙️ Configuration Guide
 
 **R3CT Daily Quests & Rewards** is designed to be as flexible as possible. The configuration is split into two parts: **Client-side** visual settings and **Server-side** core mechanics.
