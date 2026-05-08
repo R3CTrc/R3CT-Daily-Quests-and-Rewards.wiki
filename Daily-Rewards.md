@@ -1,8 +1,10 @@
 # 📅 Daily Rewards Setup
 
-The `daily_rewards.json` file controls the loot players receive simply for logging into the server consecutive days in a row. It features a tiered progression system, rewarding players with better loot the longer they maintain their streak!
+The `r3ct_daily_rewards.json` file controls the loot players receive simply for logging into the server. It features a tiered progression system, rewarding players with better loot the further they are in their 7-day week!
 
-**File Location:** `config/r3ct/daily_rewards.json`
+*Note: Missing a day does NOT reset your 7-day progress. It only resets your Streak Multiplier!*
+
+**File Location:** `config/r3ct_daily/r3ct_daily_rewards.json`
 
 ---
 
@@ -15,17 +17,16 @@ Inside each tier, you will find **nested arrays** (arrays within arrays). This r
 {
   "days_1_to_4": [
     [
-      { "item": "minecraft:leather", "min_amount": 4, "max_amount": 16, "weight": 100 },
-      { "item": "minecraft:iron_ingot", "min_amount": 4, "max_amount": 8, "weight": 100 }
+      { "item": "minecraft:leather", "min_amount": 4, "max_amount": 16, "weight": 100, "color": "&e" },
+      { "item": "minecraft:iron_ingot", "min_amount": 4, "max_amount": 8, "weight": 100, "color": "&f" }
     ],
     [
-      { "item": "minecraft:cooked_beef", "min_amount": 4, "max_amount": 8, "weight": 100 },
-      { "item": "minecraft:cooked_chicken", "min_amount": 4, "max_amount": 8, "weight": 100 }
+      { "item": "minecraft:cooked_beef", "min_amount": 4, "max_amount": 8, "weight": 100, "color": "&c" }
     ]
   ],
   "day_7": [
     [
-      { "item": "minecraft:netherite_scrap", "min_amount": 2, "max_amount": 2, "weight": 100 }
+      { "item": "minecraft:netherite_scrap", "min_amount": 2, "max_amount": 2, "weight": 100, "color": "&4" }
     ]
   ]
 }
@@ -49,13 +50,14 @@ By adding more pools (brackets `[...]`) inside a day tier, you increase the tota
 
 Every object inside the pools uses the same logic:
 
-* **`item`** *(String)*: The ID of the item (e.g., `minecraft:gold_ingot` or a custom tag like `r3ct:random_trim_template`).
+* **`item`** *(String)*: The ID of the item (e.g., `minecraft:gold_ingot`).
 * **`min_amount`** *(Integer)*: Minimum drop quantity.
 * **`max_amount`** *(Integer)*: Maximum drop quantity.
-* **`weight`** *(Integer)*: The chance of this specific item being chosen **from its specific pool**. Higher weight = higher chance.
+* **`weight`** *(Integer)*: The chance of this specific item being chosen **from its specific pool**.
+* **`color`** *(String)*: Colors the tooltip text in the GUI using standard Minecraft color codes (`&a`, `&b`, etc.).
 
 ---
 
 ## 💡 Balancing Tips
-* **The Day 7 Milestone:** The `"day_7"` tier is the ultimate weekly reward. It is highly recommended to put rare, high-value items here (like Netherite, Enchanted Golden Apples, or exclusive modded items) to keep players motivated to log in every day.
+* **The Day 7 Milestone:** The `"day_7"` tier is the ultimate weekly reward. Put rare, high-value items here (like Netherite, Enchanted Golden Apples, or exclusive modded items).
 * **Food & Resources:** Use the multiple pools system to ensure players get a balanced mix of items daily (e.g., Pool 1 = Building blocks, Pool 2 = Food, Pool 3 = Small utility items).
