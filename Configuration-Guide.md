@@ -1,3 +1,4 @@
+//Configuration Guide
 # ⚙️ Configuration Guide
 
 **R3CT Daily Quests & Rewards** is designed to be as flexible as possible. The configuration is split into two parts: **Client-side** visual settings and **Server-side** core mechanics.
@@ -6,7 +7,7 @@
 
 ## 🖥️ Client-Side Settings (In-Game)
 
-Client settings only affect the player's personal visual experience and do not change any gameplay mechanics or server rules. 
+Client settings only affect the player's personal visual experience and do not change any gameplay mechanics or server rules. They are stored locally in `config/r3ct_daily/r3ct_daily_client.json`.
 
 Players can access these settings directly in the game:
 * **Fabric:** Accessible via the **Mod Menu** mod.
@@ -22,30 +23,29 @@ Players can access these settings directly in the game:
 
 ## 🛠️ Server-Side Configuration (JSON Files)
 
-If you are running a server or building a modpack, this is where the magic happens! All core mechanics are fully data-driven.
+If you are running a server or building a modpack, this is where the magic happens! All core mechanics are fully data-driven. You can even click the buttons in the in-game Server Config menu to open these files instantly.
 
 After running the game or server with the mod for the first time, navigate to the following directory:
-👉 `config/r3ct/`
+👉 `config/r3ct_daily/`
 
 Inside, you will find 4 main configuration files. Here is a quick overview of what each file does:
 
-### 1. `r3ctdailyquests.json` (Core Mechanics)
+### 1. `r3ct_daily_server.json` (Core Mechanics)
 This file controls the global technical rules of the mod.
-* **Quest Refresh Time:** Set the specific hour when daily quests reset.
-* **Reroll Costs:** Determine what it costs a player to reroll an unwanted quest.
-* **Streak Shields:** Configure how many consecutive "perfect days" are needed to earn a Streak Shield.
-* **XP Rewards:** Tweak global experience multipliers.
+* **Milestone Rewards:** Configure the epic rewards for reaching 50/100/150/200 points, or 7/14/21 daily login cycles.
+* **Quest Rerolling:** Set the point costs for rerolling tasks.
+* **Streak Shields:** Configure how many perfect days are needed to earn a shield.
 * *Detailed setup guide:* ➡️ **[Core Mechanics](Core-Mechanics)**
 
-### 2. `quests.json` (The Quest Pool)
-The heart of the mod! Here you can add, edit, or remove all the daily tasks players can receive (e.g., mining blocks, killing mobs).
+### 2. `r3ct_daily_quests.json` (The Quest Pool)
+The heart of the mod! Here you can add, edit, or remove all the daily tasks players can receive based on dimensions (Overworld, Nether, End).
 * *Detailed setup guide:* ➡️ **[Quests Setup](Quests-Setup)**
 
-### 3. `daily_quest_rewards.json` (Task Completion Loot)
-Controls the randomized bonus rewards given to players when they successfully complete their daily quests. Adjust the item types, quantities, and drop chances (weights).
+### 3. `r3ct_daily_quests_rewards.json` (Task Completion Loot)
+Controls the randomized bonus rewards given to players when they successfully complete their daily quests. Adjust the item types, quantities, weights, and tooltip colors.
 * *Detailed setup guide:* ➡️ **[Daily Quest Rewards](Daily-Quest-Rewards)**
 
-### 4. `daily_rewards.json` (Login Streak Loot)
+### 4. `r3ct_daily_rewards.json` (Login Streak Loot)
 Customizes the consecutive login rewards. You can create different loot pools for specific day tiers (e.g., Days 1-4, Days 5-6, and the big Day 7 milestone).
 * *Detailed setup guide:* ➡️ **[Daily Rewards](Daily-Rewards)**
 
@@ -56,8 +56,6 @@ Customizes the consecutive login rewards. You can create different loot pools fo
 You don't need to restart your entire server or game just to change a quest reward! 
 After editing and saving your `.json` files, simply use the built-in admin command in-game or in the server console to apply your changes instantly:
 
-    /daily reload
+    /daily admin reload
 
-*(Make sure you have the appropriate admin permissions/OP to use this command).*
-
-**💡 Pro Tip:** *Be sure your JSON formatting is valid before reloading! A single missing comma or bracket can break the file. You can use a free tool like [JSONLint](https://jsonlint.com/) to verify your code.*
+*(Make sure you are a Server Operator to use this command).*
