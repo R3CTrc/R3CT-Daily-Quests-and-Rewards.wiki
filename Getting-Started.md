@@ -4,7 +4,7 @@ Welcome to the **R3CT Daily Quests & Rewards** setup guide! This page will walk 
 
 ## 🔌 Requirements & Dependencies
 
-Before installing, ensure your game or server is running **Minecraft 1.21.11**. You will also need to install a few library mods depending on your chosen mod loader:
+Before installing, ensure your game or server is running a compatible version of Minecraft. You will also need to install a few library mods depending on your chosen mod loader:
 
 ### 🟠 For Fabric:
 * **[Fabric API](https://modrinth.com/mod/fabric-api)** (Required)
@@ -35,16 +35,16 @@ Installing the mod is exactly the same for both Singleplayer (Client) and Multip
 
 When you launch the game or start your server for the first time with the mod installed, it will automatically generate the default configuration files. 
 
-You can find them in your directory under: `config/r3ct/`
+You can find them in your directory under: `config/r3ct_daily/`
 
 **🎮 If you are a Player:**
 You are good to go! Jump into the game and:
-* Press **`G`** to open your Daily Quests menu.
+* Press **`G`** to open your Daily Quests & Leaderboard menu.
 * Press **`H`** to open your Login Rewards menu.
 * Press **`.`** (period) to toggle the on-screen Quest HUD.
 
 **🛠️ If you are a Server Admin or Modpack Creator:**
-The default settings are great, but the true power of this mod is customization! Head over to the next pages to learn how to rewrite the rules to fit your project:
+The default settings are great, but the true power of this mod is customization! Head over to the next pages to learn how to rewrite the rules to fit your project. Best of all, you can access and open all config files directly from the in-game Mod Settings menu!
 * ➡️ **[Configuration Guide](Configuration-Guide)**
 * ➡️ **[Core Mechanics](Core-Mechanics)**
 * ➡️ **[Quests Setup](Quests-Setup)**
