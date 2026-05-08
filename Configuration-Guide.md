@@ -44,8 +44,8 @@ The heart of the mod! Here you can add, edit, or remove all the daily tasks play
 Controls the randomized bonus rewards given to players when they successfully complete their daily quests. Adjust the item types, quantities, weights, and tooltip colors.
 * *Detailed setup guide:* ➡️ **[Daily Quest Rewards](Daily-Quest-Rewards)**
 
-### 4. `r3ct_daily_rewards.json` (Login Streak Loot)
-Customizes the consecutive login rewards. You can create different loot pools for specific day tiers (e.g., Days 1-4, Days 5-6, and the big Day 7 milestone).
+### 4. `r3ct_daily_rewards.json` (Login Loot)
+Customizes the login rewards. You can create different loot pools for specific day tiers (e.g., Days 1-4, Days 5-6, and the big Day 7 milestone).
 * *Detailed setup guide:* ➡️ **[Daily Rewards](Daily-Rewards)**
 
 ---
