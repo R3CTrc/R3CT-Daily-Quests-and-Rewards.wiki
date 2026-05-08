@@ -151,7 +151,7 @@ Sometimes you want a quest to accept multiple blocks or items without creating 1
 
 ### For `BREAK_BLOCK`
 * `r3ct:oak_logs`, `r3ct:birch_logs`, `r3ct:spruce_logs`, `r3ct:jungle_logs`, `r3ct:acacia_logs`, `r3ct:dark_oak_logs`, `r3ct:mangrove_logs`, `r3ct:cherry_logs`, `r3ct:pale_oak_logs` *(Accepts logs, wood, stripped variants)*
-* `r3ct:iron_ores`, `r3ct:gold_ores`, `r3ct:copper_ores`, `r3ct:diamond_ores`, `r3ct:lapis_ores`, `r3ct:nether_quartz_ores` *(Accepts regular and Deepslate variants)*
+* `r3ct:coal_ores`, `r3ct:iron_ores`, `r3ct:gold_ores`, `r3ct:copper_ores`, `r3ct:diamond_ores`, `r3ct:lapis_ores`, `r3ct:nether_quartz_ores`, `r3ct:redstone_ores` *(Accepts regular and Deepslate variants)*
 
 ### For `CRAFT_ITEM`
 * `r3ct:banner_patterns` *(Any banner pattern)*
