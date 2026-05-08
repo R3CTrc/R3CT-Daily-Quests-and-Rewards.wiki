@@ -1,16 +1,14 @@
 # ⚔️ Quests Setup
 
-The `quests.json` file is the heart of the daily tasks system. It contains the entire pool of quests that the mod will randomly select from. 
+The `r3ct_daily_quests.json` file is the heart of the daily tasks system. It contains the entire pool of quests that the mod will randomly select from, sorted by dimension!
 
-**File Location:** `config/r3ct/quests.json`
+**File Location:** `config/r3ct_daily/r3ct_daily_quests.json`
 
 ---
 
 ## 📝 The JSON Structure
 
-Unlike standard flat lists, the quests are divided into three distinct categories based on dimensions. This ensures players get a balanced variety of tasks.
-
-The file uses three main arrays: `"overworld_quests"`, `"nether_quests"`, and `"end_quests"`. Here is a structural example:
+Quests are divided into three main arrays: `"overworld_quests"`, `"nether_quests"`, and `"end_quests"`. Here is a structural example:
 
 ```json
 {
@@ -41,20 +39,6 @@ The file uses three main arrays: `"overworld_quests"`, `"nether_quests"`, and `"
       "reward_item": "minecraft:netherite_scrap",
       "reward_amount": 1
     }
-  ],
-  "end_quests": [
-    {
-      "id": "as_przestworzy",
-      "name": "r3ct.quest.as_przestworzy.name",
-      "description": "r3ct.quest.as_przestworzy.desc",
-      "difficulty": 2,
-      "action_type": "ELYTRA_FLIGHT_NO_LAND",
-      "target": "any",
-      "amount": 2000,
-      "points": 4,
-      "reward_item": "r3ct:firework_tier_3",
-      "reward_amount": 16
-    }
   ]
 }
 ```
@@ -63,39 +47,134 @@ The file uses three main arrays: `"overworld_quests"`, `"nether_quests"`, and `"
 
 ## 🔍 Parameter Breakdown
 
-Every quest requires specific parameters to function.
-
 * **`id`** *(String)*: A unique internal identifier for the quest.
-* **`name` & `description`** *(String)*: The text shown in the GUI. 
-  * *Note:* By default, these use Translation Keys (e.g., `r3ct.quest.id.name`) to support multiple languages via Resource Packs. However, you can simply write normal text here like `"Mine 10 Iron"`.
-* **`difficulty`** *(Integer)*: The tier of the quest. Typically `0` (Easy), `1` (Medium), or `2` (Hard).
+* **`name` & `description`** *(String)*: The text shown in the GUI. Uses Translation Keys by default to support multi-language, but you can write standard text like `"Mine 10 Iron"`.
+* **`difficulty`** *(Integer)*: `0` (Easy), `1` (Medium), or `2` (Hard).
 * **`action_type`** *(String)*: The exact trigger required to progress the quest. *(See section below).*
-* **`target`** *(String)*: What the player needs to interact with. It can be a specific item (`minecraft:diamond`), a biome (`desert`), or simply `"any"` if the action itself is enough.
-* **`amount`** *(Integer)*: The number of times or distance required to complete the task.
-* **`points`** *(Integer)*: Represents the **Total Points** the player earns upon completion of this quest.
-* **`reward_item`** *(String)*: The registry name of the item given to the player.
+* **`target`** *(String)*: What the player needs to interact with (`minecraft:diamond`, `desert`, or `"any"`).
+* **`amount`** *(Integer)*: The number of times or distance required.
+* **`points`** *(Integer)*: Points earned towards the global Milestone bar.
+* **`reward_item`** *(String)*: The registry ID of the item given.
 * **`reward_amount`** *(Integer)*: How many of the reward items to give.
 
 ---
 
-## ⚙️ Action Types & Targets
+## ⚙️ Full List of Action Types & Targets
 
-The mod features a massive library of built-in triggers. 
+Below is the complete list of all valid `action_type` keys available in the mod, categorized by gameplay style. 
 
-### Standard Actions
-These actions are 100% reliable and require a standard `target` (like a block, item, or mob ID):
-* `"BREAK_BLOCK"` (Target: `minecraft:obsidian`)
-* `"PICKUP_ITEM"` (Target: `minecraft:sugar_cane`)
-* `"KILL_MOB"` (Target: `minecraft:zombie`)
-* `"CRAFT_ITEM"`, `"SMELT_ITEM"`, `"TAME_MOB"`, `"BREED_ANIMAL"`
+### ⛏️ Blocks & Environment
+* **`BREAK_BLOCK`** - Mine a block (Target: Block ID or custom `r3ct:` tags).
+* **`PLACE_BLOCK`** - Place a block (Target: Block ID).
+* **`PLACE_SAPLING`** - Place any sapling (Target: Block ID).
+* **`PLACE_SEED`** - Plant any crop/seed (Target: Block ID).
+* **`PLACE_BED_IN_VILLAGE`** - Place a bed within a village boundary.
+* **`COLLECT_HONEY`** - Use a glass bottle on a full beehive/nest.
+* **`CHARGE_RESPAWN_ANCHOR`** - Use glowstone on a respawn anchor.
+* **`IGNITE_TNT`** - Ignite TNT using Flint & Steel or a Fire Charge.
+* **`EMPTY_COMPOSTER`** - Empty a fully composted Composter.
+* **`PLAY_JUKEBOX`** - Insert any music disc into a Jukebox.
 
-### Specialized Actions
-These actions are highly specific and usually use `"any"` as the target, as the action itself is the entire objective:
-* `"ELYTRA_FLIGHT_NO_LAND"` - Fly with Elytra without touching the ground (Amount = Distance).
-* `"CURE_ZOMBIE_VILLAGER"` - Cure a zombie villager.
-* `"SILK_TOUCH_BEE_NEST"` - Mine a bee nest using a Silk Touch tool.
-* `"BLOCK_PROJECTILE"` - Block an incoming projectile with a shield.
-* `"SWIM_LAVA_FIRE_RES"` - Swim in lava while having the Fire Resistance effect.
+### ⚔️ Combat & Mobs
+* **`KILL_MOB`** - Kill an entity (Target: Entity ID).
+* **`KILL_LOW_HP`** - Kill a mob while having 2 hearts or less (Target: Entity ID).
+* **`KILL_MOB_IN_NETHER`** - Specifically kill skeletons in the Nether.
+* **`KILL_MOB_NO_RAID`** - Kill a pillager OUTSIDE of a raid.
+* **`KILL_MOB_IN_RAID`** - Kill a ravager DURING a raid.
+* **`KILL_MOB_VILLAGE`** - Kill a monster within village boundaries.
+* **`KILL_GHAST_FIREBALL`** - Kill a Ghast by deflecting its own fireball back at it.
+* **`DEAL_DAMAGE`** / **`TAKE_DAMAGE`** / **`TAKE_DAMAGE_DAY`** - Deal/Take damage (Target: Entity ID).
+* **`POTION_DAMAGE`** - Damage a mob with a splash/lingering potion.
+* **`PROJECTILE_DAMAGE`** - Shoot a mob with an arrow.
+* **`TRIDENT_SNIPER`** - Hit a mob with a Trident from at least 20 blocks away.
+* **`KNOCKBACK_ATTACK`** - Hit a mob while sprinting.
+* **`FALLING_ATTACK`** - Hit a mob while falling (fall distance > 3 blocks).
+* **`CRITICAL_STRIKE`** - Land a critical melee hit.
+* **`BLOCK_PROJECTILE`** - Block a projectile with a shield.
+* **`BLOCK_EXPLOSION`** - Block a Creeper explosion with a shield (must be within 5 blocks).
+
+### 🐾 Animals & Villagers
+* **`TAME_MOB`** - Tame an animal (Target: Entity ID).
+* **`BREED_ANIMAL`** - Breed two animals (Target: Entity ID, or `minecraft:mule`).
+* **`CURE_ZOMBIE_VILLAGER`** - Cure a Zombie Villager.
+* **`BRUSH_ARMADILLO`** - Use a brush on an Armadillo.
+* **`CATCH_FISH_BUCKET`** - Catch a fish in a water bucket.
+* **`PIGLIN_BARTER`** - Successfully barter with a Piglin using gold.
+* **`INTERACT_ENTITY`** - Currently used for shearing sheep (Target: `minecraft:sheep_shear`).
+* **`VILLAGER_PROFESSION`** - Be nearby when a villager claims a new profession (Target: Profession ID).
+* **`TRADE`** - Complete any trade with a villager.
+* **`TRADE_ITEM`** - Receive a specific item from a trade (Target: Item ID).
+* **`TRADE_SELL`** - Give a specific item to a villager in a trade (Target: Item ID).
+* **`TRADE_WANDERING`** - Trade with a Wandering Trader.
+* **`TRADE_MASTER`** - Trade with a Master-level villager (Level 5).
+* **`BUILD_GOLEM`** - Build a golem/boss (Target: `snow`, `iron`, `copper`, or `wither`).
+
+### 🏃 Movement & Distance
+*(Note: Amount = blocks traveled / distance)*
+* **`WALK_DISTANCE`** / **`SPRINT_DISTANCE`** / **`WALK_OR_SPRINT_DISTANCE`**
+* **`SWIM_DISTANCE`** / **`BOAT_DISTANCE`** / **`MINECART_DISTANCE`** * **`HORSE_DISTANCE`** / **`STRIDER_DISTANCE`**
+* **`PEARL_DISTANCE`** - Throw an Ender Pearl (Amount = teleport distance).
+* **`ELYTRA_FLIGHT_NO_LAND`** - Fly consecutively with an Elytra.
+* **`LEVITATION_HEIGHT`** - Gain height while under the Levitation effect.
+* **`FALL_FROM_HEIGHT`** - Survive a fall (Target: Height integer, e.g., `"50"`).
+* **`JUMP`** - Number of times jumped.
+
+### 🛠️ Crafting, Items & Inventory
+* **`CRAFT_ITEM`** - Craft an item (Target: Item ID).
+* **`CRAFT_FENCE_GATE`** / **`CRAFT_BOAT_WITH_CHEST`** - Craft specific item types.
+* **`BREAK_ITEM`** - Deplete an item's durability until it breaks.
+* **`CONSUME_ITEM`** - Eat/drink an item.
+* **`USE_ITEM`** / **`THROW_EGG`** - Use an item.
+* **`HAS_ITEMS`** - Keep specific items in the inventory.
+* **`USE_LOOM`** / **`GRINDSTONE_ITEM`** / **`TRIM_ARMOR`** - Modify items in specific GUI menus.
+* **`SMELT_ITEM`** / **`BLAST_SMELT`** / **`SMELT_NUGGETS`** - Smelt items in a furnace/blast furnace/smoker.
+* **`BREW_POTION`** / **`BREW_POTION_LEVEL_2`** / **`BREW_POTION_EXTENDED`** - Brew potions in a brewing stand.
+* **`ENCHANT_ITEM`** - Enchant any item in the Enchanting Table.
+* **`ENCHANT_WITH`** - Apply a specific enchantment (Target: Enchantment ID, e.g., `minecraft:unbreaking`).
+
+### 🌍 Exploration & Misc
+* **`VISIT_BIOME`** / **`TIME_IN_BIOME`** - Be in a specific biome (Target: Biome ID or `ocean`).
+* **`ENTER_STRUCTURE`** - Enter a specific structure (Target: Structure ID).
+* **`TIME_BELOW_Y0`** - Spend time below Y=0.
+* **`ALTITUDE_HIGH`** - Spend time above Y=200.
+* **`HAS_EFFECTS`** - Have a specific number of simultaneous potion effects (Target: integer, e.g., `"3"`).
+* **`HEAL`** - Restore missing health (Amount = health points).
+* **`SLEEP_IN_VILLAGE`** - Successfully sleep in a bed within village boundaries.
+* **`SWIM_LAVA_FIRE_RES`** - Swim in lava while Fire Resistance is active.
+* **`HERO_OF_THE_VILLAGE`** - Have the Hero of the Village effect active.
+
+---
+
+## 🎯 Custom `r3ct:` Target Tags
+
+Sometimes you want a quest to accept multiple blocks or items without creating 10 separate tasks. We've hardcoded these specific `r3ct:` tags that you can use as the `target` parameter for specific action types:
+
+### For `BREAK_BLOCK`
+* `r3ct:oak_logs`, `r3ct:birch_logs`, `r3ct:spruce_logs`, `r3ct:jungle_logs`, `r3ct:acacia_logs`, `r3ct:dark_oak_logs`, `r3ct:mangrove_logs`, `r3ct:cherry_logs`, `r3ct:pale_oak_logs` *(Accepts logs, wood, stripped variants)*
+* `r3ct:iron_ores`, `r3ct:gold_ores`, `r3ct:copper_ores`, `r3ct:diamond_ores`, `r3ct:lapis_ores`, `r3ct:nether_quartz_ores` *(Accepts regular and Deepslate variants)*
+
+### For `CRAFT_ITEM`
+* `r3ct:banner_patterns` *(Any banner pattern)*
+* `r3ct:harnesses` *(Any item ending with _harness)*
+* `r3ct:clock_or_compass` *(Craft either a clock or a compass)*
+
+### For `BREAK_ITEM`
+* `r3ct:boots` *(Break any type of boots through durability loss)*
+
+### For `SMELT_ITEM`
+* `r3ct:glazed_terracotta` *(Smelt any terracotta into its glazed version)*
+
+### For `HAS_ITEMS`
+* `r3ct:mushrooms` *(Red or Brown)*
+* `r3ct:sniffer_seeds` *(Torchflower Seeds or Pitcher Pod)*
+* `r3ct:flowers` *(Any item in the `#minecraft:flowers` tag)*
+* `r3ct:leaves` *(Any item in the `#minecraft:leaves` tag)*
+* `r3ct:raw_fishes` *(Any item in the `#minecraft:fishes` tag)*
+* `r3ct:eggs` *(Regular, Brown, or Blue eggs)*
+* `r3ct:full_beehive` *(A Beehive/Nest containing 3 or more bees)*
+
+### For Biomes
+* `r3ct:frozen_biomes` *(Any snowy/icy/frozen biome or grove)*
 
 ---
 
@@ -106,6 +185,6 @@ In the default configuration, you will notice some targets and rewards using the
 These are **hardcoded custom features** specifically built into the mod's backend for those exact default quests.
 
 **What you need to know when making custom quests:**
-1. **You can safely use the existing ones:** If an `r3ct:` tag (like `"r3ct:slow_falling_potion"`) is already present in the default file, you can copy it and use it in your own quests.
-2. **Do NOT invent new ones:** Writing something like `"r3ct:my_custom_item"` will not work and may cause errors, as the mod doesn't have the background logic to support it. 
-3. **Stick to standard IDs:** When creating entirely new quests from scratch, always use standard registries like `minecraft:diamond`, `minecraft:zombie`, or IDs from other mods like `create:andesite_alloy` to guarantee they work 100% correctly!
+1. **You can safely use the existing ones:** If an `r3ct:` tag is already present in the default file, you can copy it and use it.
+2. **Do NOT invent new ones:** Writing something like `"r3ct:my_custom_item"` will not work. 
+3. **Stick to standard IDs:** When creating entirely new quests, always use standard registries like `minecraft:diamond`, `minecraft:zombie`, or IDs from other mods like `create:andesite_alloy`.
