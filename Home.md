@@ -17,24 +17,23 @@ Welcome to the official documentation! This wiki contains everything you need to
 
 Use the sidebar on the right or jump straight into the documentation below:
 
-* **📥 [Getting Started](Getting-Started)** - Installation instructions and required dependencies.
-* **⚙️ [Configuration Guide](Configuration-Guide)** - How to adjust the core mechanics and in-game client settings.
-* **🛠️ [Core Mechanics](Core-Mechanics)** - The master configuration for global rules, rerolls, milestone rewards, and streak shields.
-* **⚔️ [Quests Setup](Quests-Setup)** - Learn how to build custom daily tasks in `r3ct_daily_quests.json`.
-* **🎁 [Daily Quest Rewards](Daily-Quest-Rewards)** - Learn how to customize the bonus loot given for completing all daily tasks.
-* **📅 [Daily Rewards](Daily-Rewards)** - Find out how to configure the tiered loot pools for consecutive login streaks.
-* **🖥️ [Commands & Permissions](Commands-&-Permissions)** - A complete list of all admin commands to manage player data.
+* **📥 [Getting Started](Getting-Started)** - Installation instructions, loaders, and required dependencies.
+* **🖥️ [Client Settings & HUD](Client-Settings)** - How players can adjust the on-screen HUD, alignment, and menu scaling (`r3ct_daily_client.json`).
+* **⚙️ [Server Mechanics](Server-Mechanics)** - The master configuration for technical rules, reroll costs, XP multipliers, and streak shields (`r3ct_daily_server.json`).
+* **⚔️ [Customizing Quests](Customizing-Quests)** - Learn how to build and balance custom daily tasks across different dimensions (`r3ct_daily_quests.json`).
+* **🎁 [Loot & Rewards System](Loot-and-Rewards)** - The ultimate guide to configuring login streaks, milestone points, and bonus drops in one place (`r3ct_daily_rewards.json`).
+* **🛡️ [Commands & Permissions](Commands-and-Permissions)** - A complete list of all admin commands to manage player data and trigger events.
 
 ---
 
 ## ✨ Why use this Wiki?
 
-While the mod works perfectly out of the box, its true power lies in its **data-driven design**. By exploring this documentation, you can completely reshape the core mechanics to suit your needs:
-* Change quest difficulty, required targets, and specific point values.
-* Create your own custom reward tiers and drop chances with custom tooltip colors.
-* Adjust technical rules like quest rerolling costs, milestone points thresholds, and Streak Shield requirements.
+While the mod works perfectly out of the box, its true power lies in its **data-driven design**. By exploring this documentation, you can completely reshape the experience to suit your server's economy and style:
+* Change quest difficulty, target items/mobs, and specific point values.
+* Create your own custom reward tiers, adjust drop chances, and define custom tooltip colors.
+* Tweak technical rules like quest rerolling costs, XP streak multipliers, milestone thresholds, and Freeze/Shield mechanics.
 
-No Java knowledge required—just simple JSON edits!
+No Java knowledge required - just simple JSON edits!
 
 ---
 
