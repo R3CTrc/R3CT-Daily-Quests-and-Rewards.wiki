@@ -1,47 +1,64 @@
-# 🖥️ Commands & Permissions
+# 🛡️ Commands & Permissions
 
-The mod provides powerful commands for both regular players and server administrators. Most features can be accessed via the beautiful GUI, but admins have access to tools for modifying player data on the fly.
-
-All commands use the base prefix `/daily`.
-
----
-
-## 👨‍💻 Admin Commands
-These commands require the player to be a Server Operator (OP Level 2+) or have the appropriate permission node.
-
-| Command | Description |
-| :--- | :--- |
-| `/daily admin reload` | Instantly reloads all JSON configuration files (`r3ct_daily_server.json`, etc.) without restarting the server. |
-| `/daily admin forcecomplete <target> all` | Forces the completion of all 5 daily quests for the specified player. |
-| `/daily admin forcecomplete <target> <index>` | Forces the completion of a specific quest slot (from 1 to 5) for the specified player. |
-| `/daily admin reset_progress <target>` | Wipes the current active quest progress and claim status for today without rerolling the quests. |
-| `/daily admin new_quests <target>` | Instantly generates 5 brand new quests for the player, clearing today's progress. |
-| `/daily admin points [add/set/remove] <target> <amount>` | Directly modify a player's global Milestone Points. |
-| `/daily admin streak set [quests/rewards] <target> <amount>` | Instantly set a player's streak multiplier for either quests or logins. |
-| `/daily admin shields set [quests/rewards] <target> <amount>` | Set how many Freeze Shields a player has in reserve. |
-| `/daily admin dimensions [unlock/revoke] <target> <dim>` | Manually unlock or lock dimension-specific quests for a player (e.g., `minecraft:the_nether`). |
-| `/daily admin clear_data <target>` | **WARNING:** Completely wipes all mod data for the specified player, treating them like a brand new join. |
+This page lists all the commands available in **R3CT Daily Quests & Rewards**. The commands are split into two categories: standard player commands (mostly handled automatically by the GUI) and powerful Admin commands for server operators to manage player data.
 
 ---
 
 ## 🎮 Player Commands
-These commands are available to everyone by default. They are mainly used internally by the GUI, but can be typed manually.
 
-| Command | Description |
-| :--- | :--- |
-| `/daily quests` | Opens the Daily Quests & Leaderboard GUI. |
-| `/daily rewards` | Opens the Login Rewards GUI. |
-| `/daily claimreward` | Claims the daily login reward for the current day. |
-| `/daily claimquest <index>` | Claims the reward for a specific completed quest (Index: `0` to `4`). |
-| `/daily claimpoints <points>` | Claims a global milestone reward based on total collected points. |
-| `/daily claimbonus <day>` | Claims a specific absolute login day bonus (7, 14, 21). |
+Players do not need any special permissions to use these commands. In most cases, players will never type these manually, as they are triggered automatically by pressing the default keybinds (`G` and `H`) or clicking buttons inside the GUI.
+
+* **`/daily quests`** - Opens the Daily Quests & Leaderboard GUI.
+* **`/daily rewards`** - Opens the Daily Login Rewards GUI.
+* **`/daily claimreward`** - Claims the daily login reward (Triggered by the GUI).
+* **`/daily claimquest <index>`** - Claims a specific quest's completion reward (Triggered by the GUI).
+* **`/daily claimpoints <amount>`** - Claims a Milestone reward from the progress bar (Triggered by the GUI).
+* **`/daily claimbonus <day>`** - Claims a 7/14/21 day bonus reward (Triggered by the GUI).
 
 ---
 
-## ⌨️ Client-Side Keybinds
+## 🛠️ Admin Commands (`/daily admin`)
 
-Players can quickly navigate the mod's features using the following default keybinds. These can be changed at any time in the standard Minecraft Controls menu.
+All administrative commands require **Server Operator (OP)** status (Permission Level 2+). These commands are incredibly useful for managing players, fixing issues, or testing your custom configurations.
 
-* **`G`** - Open Daily Quests & Leaderboards Menu
-* **`H`** - Open Daily Rewards Menu
-* **`.` (Period)** - Toggle the on-screen Quest HUD.
+### ⚙️ Server Configuration
+* **`/daily admin reload`**
+  * **Description:** Instantly reloads all server-side `.json` configuration files without needing to restart the server.
+
+### 📝 Quest Management
+* **`/daily admin forcecomplete <target> all`**
+  * **Description:** Instantly completes all active daily quests for the specified player.
+* **`/daily admin forcecomplete <target> <index 1-5>`**
+  * **Description:** Instantly completes a specific quest slot (1 to 5) for the player.
+* **`/daily admin new_quests <target>`**
+  * **Description:** Wipes the player's current quests and forces the mod to immediately generate a fresh batch of daily tasks.
+* **`/daily admin reset_progress <target>`**
+  * **Description:** Resets the player's quest progress for the day back to zero (does not generate new quests, just clears the progress of existing ones).
+
+### 🏆 Points & Progression
+* **`/daily admin points add <target> <amount>`**
+  * **Description:** Adds a specific amount of Quest Points to the player's milestone bar.
+* **`/daily admin points set <target> <amount>`**
+  * **Description:** Sets the player's Quest Points to a specific exact number.
+* **`/daily admin points remove <target> <amount>`**
+  * **Description:** Removes a specific amount of Quest Points from the player.
+
+### 🔥 Streaks & Shields (Freezes)
+* **`/daily admin streak set quests <target> <amount>`**
+  * **Description:** Changes the player's Quest Completion streak.
+* **`/daily admin streak set rewards <target> <amount>`**
+  * **Description:** Changes the player's Daily Login streak.
+* **`/daily admin shields set quests <target> <amount>`**
+  * **Description:** Gives or removes Quest Shields (Freezes) for the target player.
+* **`/daily admin shields set rewards <target> <amount>`**
+  * **Description:** Gives or removes Reward Shields (Freezes) for the target player.
+
+### 🌍 Dimensions
+* **`/daily admin dimensions unlock <target> <dimension_name>`**
+  * **Description:** Manually unlocks a dimension for a player so they can start receiving quests from that dimension's pool (e.g., `nether`, `end`).
+* **`/daily admin dimensions revoke <target> <dimension_name>`**
+  * **Description:** Removes a dimension unlock from a player.
+
+### ⚠️ Danger Zone
+* **`/daily admin clear_data <target>`**
+  * **Description:** Completely wipes **ALL** R3CT Daily data for the specified player. This resets their streaks, points, claimed rewards, and quests back to a brand-new state. **Use with caution!**
