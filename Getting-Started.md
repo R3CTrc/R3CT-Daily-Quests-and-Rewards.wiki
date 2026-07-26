@@ -45,8 +45,7 @@ You are good to go! Jump into the game and:
 
 **🛠️ If you are a Server Admin or Modpack Creator:**
 The default settings are great, but the true power of this mod is customization! Head over to the next pages to learn how to rewrite the rules to fit your project. Best of all, you can access and open all config files directly from the in-game Mod Settings menu!
-* ➡️ **[Configuration Guide](Configuration-Guide)**
-* ➡️ **[Core Mechanics](Core-Mechanics)**
-* ➡️ **[Quests Setup](Quests-Setup)**
-* ➡️ **[Daily Quest Rewards](Daily-Quest-Rewards)**
-* ➡️ **[Daily Rewards](Daily-Rewards)**
+* ➡️ **[Client Settings & HUD](Client-Settings)**
+* ➡️ **[Server Mechanics](Server-Mechanics)**
+* ➡️ **[Customizing Quests](Customizing-Quests)**
+* ➡️ **[Loot & Rewards System](Loot-and-Rewards)**
